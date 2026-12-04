@@ -39,7 +39,7 @@ For a liveness failure, check fairness first. Without a fairness condition in `S
 
 These two files are part of the **TLA+ Model Checking Helper** skill for AI coding agents. The full skill adds step-by-step procedures for reading specs, walking counterexample traces, writing invariants and fairness conditions, an English-to-TLA+ phrasebook, and example specs with a deliberately broken one to practise on.
 
-[TLA+ Model Checking Helper on Agensi ($2)](https://agensi.io/skills/tla-model-checking-helper-explain-specs-and-tlc-errors)
+[TLA+ Model Checking Helper on Agensi](https://agensi.io/skills/tla-model-checking-helper-explain-specs-and-tlc-errors)
 
 ## Corrections
 
